@@ -9,8 +9,7 @@ app = Flask(__name__)
 # It's highly recommended to set your API key as an environment variable
 # and not to hardcode it directly in your code.
 # For example: os.environ.get("GEMINI_API_KEY")
-# For this example, I'm using the key you provided, but be careful with it.
-API_KEY = "AIzaSyBZ_Mea6_FaJVcWTYhc4r1OAlGzjdQIkxw"
+API_KEY = os.environ.get("GEMINI_API_KEY", "YOUR_GEMINI_API_KEY")
 
 # Configure the Gemini API client
 genai.configure(api_key=API_KEY)
